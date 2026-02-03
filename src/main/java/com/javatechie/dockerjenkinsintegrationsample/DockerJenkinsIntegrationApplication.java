@@ -10,4 +10,5 @@ public class DockerJenkinsIntegrationApplication {
         SpringApplication.run(DockerJenkinsIntegrationApplication.class, args);
     }
 
+        System.out.println("Inside my main method of spring boot application") ;
 }
